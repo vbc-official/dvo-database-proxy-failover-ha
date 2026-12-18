@@ -1,0 +1,17 @@
+{
+  "name": "dvo-database-proxy-failover-ha",
+  "displayName": "High-Availability Database Failover and Connection Proxy Setup (Thiết lập Database Failover sẵn sàng cao và Connection Proxy)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dvo-database-proxy-failover-ha",
+  "homepage": "https://github.com/vbc-official",
+  "description": "High-Availability Database Failover and Connection Proxy Setup | Thiết lập Database Failover sẵn sàng cao và Connection Proxy - Cấu hình connection pooling",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dvo-database-proxy-failover-ha (Thiết lập Database Failover sẵn sàng cao và Connection Proxy) to my current task",
+    "Validate inputs and checklist for dvo-database-proxy-failover-ha"
+  ]
+}
